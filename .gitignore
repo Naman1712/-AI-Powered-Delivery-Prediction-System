@@ -1,0 +1,65 @@
+
+- 
++ # Dependencies
++ node_modules/
++ package-lock.json
++ yarn.lock
++ 
++ # Environment variables
++ .env
++ .env.local
++ .env.*.local
++ 
++ # Build outputs
++ build/
++ dist/
++ out/
++ 
++ # Frontend
++ frontend/build/
++ frontend/.next
++ frontend/out
++ 
++ # Backend
++ backend/node_modules/
++ 
++ # Logs
++ logs/
++ *.log
++ npm-debug.log*
++ yarn-debug.log*
++ yarn-error.log*
++ 
++ # OS files
++ .DS_Store
++ Thumbs.db
++ .DS_Store?
++ ._*
++ .Spotlight-V100
++ .Trashes
++ ehthumbs.db
++ 
++ # IDE files
++ .vscode/
++ .idea/
++ *.swp
++ *.swo
++ *.swn
++ .vim
++ *.sublime-workspace
++ *.sublime-project
++ 
++ # Testing
++ .nyc_output/
++ coverage/
++ jest-coverage/
++ 
++ # Misc
++ .cache
++ .eslintcache
++ 
++ # Python
++ __pycache__/
++ *.py[cod]
++ *$py.class
++ 
